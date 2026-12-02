@@ -1,0 +1,81 @@
+{
+  "generated_at_utc": "2026-12-01T18:14:14.934187+00:00",
+  "model": "padim",
+  "category": "metal_nut",
+  "checkpoint_path": "C:\\Users\\sarra\\.gemini\\antigravity\\scratch\\industrial-defect-detection\\ml\\results\\checkpoints\\padim\\metal_nut\\padim_metal_nut.pt",
+  "config": {
+    "backbone": "resnet18",
+    "layers": [
+      "layer1",
+      "layer2",
+      "layer3"
+    ],
+    "n_features": 100,
+    "image_size": 256,
+    "batch_size": 16,
+    "seed": 42,
+    "std_multiplier": 3.0
+  },
+  "dataset_counts": {
+    "train_normal": 187,
+    "val_normal": 33,
+    "test_total": 115,
+    "test_normal": 22,
+    "test_defective": 93
+  },
+  "validation_calibration": {
+    "method": "normal_val_max(mean+3.0std, p99)",
+    "val_mean": 24.730534,
+    "val_std": 6.312325,
+    "val_min": 15.875995,
+    "val_max": 40.249874,
+    "val_p95": 37.000789,
+    "val_p99": 39.517331,
+    "image_threshold": 43.667508,
+    "pixel_val_mean": 10.353105,
+    "pixel_val_std": 2.455989,
+    "pixel_val_p995": 19.529237,
+    "pixel_threshold": 19.529237
+  },
+  "thresholds": {
+    "image_threshold": 43.667508,
+    "pixel_threshold": 19.529237
+  },
+  "image_metrics": {
+    "image_auroc": 0.9448,
+    "precision": 0.971,
+    "recall": 0.7204,
+    "f1_score": 0.8272,
+    "confusion_matrix": {
+      "tn": 20,
+      "fp": 2,
+      "fn": 26,
+      "tp": 67
+    }
+  },
+  "pixel_metrics": {
+    "pixel_auroc": 0.9418,
+    "pixel_precision": 0.5546,
+    "pixel_recall": 0.7208,
+    "pixel_f1": 0.6269,
+    "aupro": 0.8553
+  },
+  "performance": {
+    "fit_time_seconds": 8.229,
+    "model_load_time_seconds": 0.659,
+    "avg_inference_time_ms": 8.814,
+    "p95_inference_time_ms": 10.804,
+    "checkpoint_size_mb": 326.3,
+    "fit_peak_gpu_memory_mb": 1128.46,
+    "eval_peak_gpu_memory_mb": 193.71
+  },
+  "environment": {
+    "python": "3.11.3",
+    "os": "Windows 10",
+    "torch": "2.14.1+cu126",
+    "torchvision": "0.29.1+cu126",
+    "anomalib": "2.8.0",
+    "cuda_available": "True",
+    "gpu_name": "NVIDIA GeForce GTX 1650"
+  }
+}

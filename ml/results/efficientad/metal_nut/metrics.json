@@ -1,0 +1,106 @@
+{
+  "generated_at_utc": "2026-12-01T18:57:15.348610+00:00",
+  "model": "efficientad",
+  "category": "metal_nut",
+  "checkpoint_path": "C:\\Users\\sarra\\.gemini\\antigravity\\scratch\\industrial-defect-detection\\ml\\results\\checkpoints\\efficientad\\metal_nut\\efficientad_metal_nut.pt",
+  "config": {
+    "model_size": "small",
+    "max_epochs": 20,
+    "lr": 0.0001,
+    "weight_decay": 1e-05,
+    "image_size": 256,
+    "batch_size": 1,
+    "seed": 42,
+    "std_multiplier": 3.0
+  },
+  "dataset_counts": {
+    "train_normal": 187,
+    "val_normal": 33,
+    "test_total": 115,
+    "test_normal": 22,
+    "test_defective": 93
+  },
+  "validation_calibration": {
+    "method": "normal_val_max(mean+3.0std, p99)",
+    "val_mean": 0.129349,
+    "val_std": 0.090912,
+    "val_min": 0.026636,
+    "val_max": 0.388854,
+    "val_p95": 0.316306,
+    "val_p99": 0.367999,
+    "image_threshold": 0.402084,
+    "pixel_val_mean": -0.21944,
+    "pixel_val_std": 0.168037,
+    "pixel_val_p995": 0.041853,
+    "pixel_threshold": 0.28467
+  },
+  "thresholds": {
+    "image_threshold": 0.402084,
+    "pixel_threshold": 0.28467
+  },
+  "image_metrics": {
+    "image_auroc": 0.9604,
+    "precision": 0.9877,
+    "recall": 0.8602,
+    "f1_score": 0.9195,
+    "confusion_matrix": {
+      "tn": 21,
+      "fp": 1,
+      "fn": 13,
+      "tp": 80
+    }
+  },
+  "pixel_metrics": {
+    "pixel_auroc": 0.9216,
+    "pixel_precision": 0.9316,
+    "pixel_recall": 0.2047,
+    "pixel_f1": 0.3357,
+    "aupro": 0.7925
+  },
+  "performance": {
+    "fit_time_seconds": 1266.879,
+    "model_load_time_seconds": 0.108,
+    "avg_inference_time_ms": 67.124,
+    "p95_inference_time_ms": 82.778,
+    "checkpoint_size_mb": 30.76,
+    "fit_peak_gpu_memory_mb": 1164.53,
+    "eval_peak_gpu_memory_mb": 873.18
+  },
+  "train_history": {
+    "max_epochs": 20,
+    "total_steps": 3740,
+    "initial_loss": 15.0385,
+    "final_loss": 3.984,
+    "epoch_losses": [
+      15.0385,
+      11.3291,
+      9.8363,
+      8.6946,
+      7.8969,
+      7.3018,
+      6.8203,
+      6.3851,
+      6.079,
+      5.7857,
+      5.5542,
+      5.332,
+      5.1273,
+      4.9096,
+      4.7965,
+      4.6367,
+      4.4859,
+      4.3553,
+      4.2543,
+      3.984
+    ]
+  },
+  "environment": {
+    "python": "3.11.3",
+    "os": "Windows 10",
+    "torch": "2.14.1+cu126",
+    "torchvision": "0.29.1+cu126",
+    "anomalib": "2.8.0",
+    "cuda_available": "True",
+    "gpu_name": "NVIDIA GeForce GTX 1650"
+  }
+}

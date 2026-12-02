@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Dataset & Large Model Artifacts (DO NOT COMMIT)
+dataset/
+.cache/
+*.tar.xz
+*.tar.gz
+*.zip
+*.ckpt
+*.pt
+*.pth
+*.onnx
+ml/results/checkpoints/
+ml/results/anomalib_runs/
+lightning_logs/
+
+# Database & Local Storage
+*.db
+*.sqlite
+*.sqlite3
+backend/uploads/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env

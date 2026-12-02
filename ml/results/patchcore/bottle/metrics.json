@@ -1,0 +1,85 @@
+{
+  "generated_at_utc": "2026-12-01T17:46:24.594304+00:00",
+  "model": "patchcore",
+  "category": "bottle",
+  "checkpoint_path": "C:\\Users\\sarra\\.gemini\\antigravity\\scratch\\industrial-defect-detection\\ml\\results\\checkpoints\\patchcore\\bottle\\patchcore_bottle.pt",
+  "config": {
+    "backbone": "wide_resnet50_2",
+    "layers": [
+      "layer2",
+      "layer3"
+    ],
+    "coreset_sampling_ratio": 0.1,
+    "num_neighbors": 9,
+    "image_size": 256,
+    "batch_size": 8,
+    "seed": 42,
+    "std_multiplier": 3.0
+  },
+  "dataset_counts": {
+    "train_normal": 178,
+    "val_normal": 31,
+    "test_total": 83,
+    "test_normal": 20,
+    "test_defective": 63
+  },
+  "validation_calibration": {
+    "method": "normal_val_max(mean+3.0std, p99)",
+    "val_mean": 25.503847,
+    "val_std": 3.187154,
+    "val_min": 22.077856,
+    "val_max": 39.471951,
+    "val_p95": 29.020546,
+    "val_p99": 36.591802,
+    "image_threshold": 36.591802,
+    "pixel_val_mean": 14.719641,
+    "pixel_val_std": 3.636169,
+    "pixel_val_p995": 23.33152,
+    "pixel_threshold": 25.628149
+  },
+  "thresholds": {
+    "image_threshold": 36.591802,
+    "pixel_threshold": 25.628149
+  },
+  "image_metrics": {
+    "image_auroc": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "confusion_matrix": {
+      "tn": 20,
+      "fp": 0,
+      "fn": 0,
+      "tp": 63
+    }
+  },
+  "pixel_metrics": {
+    "pixel_auroc": 0.9854,
+    "pixel_precision": 0.3812,
+    "pixel_recall": 0.9958,
+    "pixel_f1": 0.5513,
+    "aupro": 0.9453
+  },
+  "performance": {
+    "fit_time_seconds": 87.847,
+    "model_load_time_seconds": 2.07,
+    "avg_inference_time_ms": 61.445,
+    "p95_inference_time_ms": 69.155,
+    "checkpoint_size_mb": 308.7,
+    "fit_peak_gpu_memory_mb": 0.0,
+    "eval_peak_gpu_memory_mb": 329.46
+  },
+  "memory_bank_shape": [
+    18227,
+    1536
+  ],
+  "environment": {
+    "python": "3.11.3",
+    "os": "Windows 10",
+    "torch": "2.14.1+cu126",
+    "torchvision": "0.29.1+cu126",
+    "anomalib": "2.8.0",
+    "cuda_available": "True",
+    "gpu_name": "NVIDIA GeForce GTX 1650"
+  }
+}
