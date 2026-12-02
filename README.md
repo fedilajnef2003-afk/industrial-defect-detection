@@ -130,21 +130,3 @@ npm run dev -- --host 127.0.0.1 --port 5173
 
 ---
 
-## 6. University Presentation & Live Demo Script
-
-1. **Dashboard (`http://127.0.0.1:5173`)**:
-   - Point out the sidebar showing live **Backend API Online**, **GTX 1650 GPU**, and **9/9 checkpoints**.
-   - Show the live inspection KPIs, real MVTec AD Image AUROC chart, and recent SQLite inspection log.
-2. **AI Inspection (Live Normal vs. Defective Demo)**:
-   - Select **Bottle** + **PatchCore**.
-   - Upload `dataset/mvtec_ad/bottle/test/good/000.png` → click **Analyze Image** → shows **Normal** (`score ≈ 23.76 < threshold 36.59`) with a clean cool heatmap.
-   - Upload `dataset/mvtec_ad/bottle/test/broken_large/000.png` → click **Analyze Image** → shows **Defective** (`score ≈ 62.74 > threshold 36.59`) in ~65 ms with pinpoint red heatmap & yellow defect contour overlay. Click **Download Overlay PNG** or **Download JSON Report**.
-3. **Model Comparison (3-Way Side-by-Side)**:
-   - Select **Metal Nut**, upload `dataset/mvtec_ad/metal_nut/test/bent/000.png` → click **Compare All Models**.
-   - Show all three models (**PatchCore**, **PaDiM**, **EfficientAD**) agreeing **Defective**, compare their inference latencies (PaDiM ~7–10 ms vs. PatchCore/EfficientAD ~60–80 ms), and toggle **Anomaly Heatmap / Defect Overlay**.
-4. **Inspection History**:
-   - Show that every demo inspection was automatically persisted to SQLite with thumbnails; demonstrate filtering by **Category**, **Model**, and **Prediction**.
-5. **Model Performance**:
-   - Present the real experimental tables & charts: highlight **PatchCore** (best accuracy, **98.28%** avg Image AUROC), **PaDiM** (fastest inference, **9.22 ms**, spatial-alignment trade-off on rotated `screw`), and **EfficientAD** (compact **30.8 MB** checkpoint, **0.11 s** load time, best `screw` **AUPRO 93.94%**).
-6. **Swagger UI (`http://127.0.0.1:8000/docs`)**:
-   - Briefly show the clean, documented OpenAPI specification behind the dashboard.
